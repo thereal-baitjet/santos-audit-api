@@ -1,0 +1,92 @@
+.hero {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: clamp(38px, 6vw, 108px);
+  align-items: center;
+  padding-block: clamp(56px, 8vw, 118px);
+}
+.kicker, .bar, .wave {
+  display: flex;
+  align-items: center;
+  font: 12px/1.5 var(--mono);
+}
+.kicker {
+  color: var(--accent);
+  gap: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.kicker span { background: currentColor; height: 1px; width: 27px; }
+.name { margin: 24px 0; font-size: clamp(66px, 7vw, 98px); line-height: .97; letter-spacing: -.069em; font-weight: 600; }
+.name span { color: var(--accent); }
+.lead { font-size: clamp(18px, 1.6vw, 22px); line-height: 1.5; color: #c2c2be; max-width: 34ch; letter-spacing: -.018em; }
+.action { margin: 32px 0 15px; display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.link { font-size: 14px; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.price { color: var(--muted); font-size: 13px; }
+.price strong { color: var(--ink); font-weight: 500; padding: 0 3px; }
+.stage {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.19;
+  border: 1px solid #37322b;
+  border-radius: 22px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 15% -10%, #775933, transparent 56%), radial-gradient(ellipse at 90% 95%, #5e4225, transparent 56%), #191714;
+}
+.stage::before {
+  content: ""; position: absolute; inset: -60%; z-index: -1;
+  background: repeating-radial-gradient(ellipse at 96% 0%, transparent 0 10px, #f8d49230 10.5px 11px);
+  transform: rotate(-22deg) scaleY(.73);
+}
+.window {
+  width: 81%;
+  color: #dadad6;
+  border-radius: 15px;
+  border: 1px solid #ffffff30;
+  background: #171818;
+  overflow: hidden;
+  box-shadow: 0 25px 70px #06040294, 0 8px 24px #0e09043d;
+}
+.bar { justify-content: space-between; gap: 8px; padding: 13px 17px; font-size: clamp(10px,1vw,13px); }
+.lights { display: flex; gap: 6px; }
+.lights i { width: 8px; height: 8px; background: #696969; border-radius: 50%; }
+.canvas {
+  display: grid; place-items: center;
+  aspect-ratio: 2.04;
+  background: radial-gradient(circle at center, #301e1a80, transparent 50%), radial-gradient(#ffffff15 .8px,transparent 1px) 0 0 / 14px 14px, #0e1011;
+}
+.brackets { display: grid; place-items: center; width: 28%; aspect-ratio: 1.25; position: relative; }
+.brackets::before {
+  content: ""; position: absolute; inset: 0; border-radius: 13px; border: 2px solid #d5c7b7;
+  mask: linear-gradient(90deg, black 22%, transparent 22% 78%, black 78%) intersect, linear-gradient(black 28%, transparent 28% 72%, black 72%);
+}
+.dot { display: block; width: 39%; aspect-ratio: 1; background: #f46354; border-radius: 50%; box-shadow: 0 0 0 6px #f4635417, 0 0 32px #ec594133; }
+.wave { padding: 13px 17px; gap: 14px; color: var(--accent); }
+.wave svg:first-child { flex: none; }
+.wave svg:nth-child(2) { flex: 1; min-width: 0; height: 32px; stroke: currentColor; stroke-width: 2.3px; stroke-linecap: round; }
+.wave span { color: var(--ink); }
+.features { display: grid; grid-template-columns: repeat(3,1fr); gap: 7%; border-block: 1px solid var(--border); padding: 46px 0; }
+.features svg { color: var(--accent); margin-bottom: 18px; }
+.features h2, .note h2 { font-size: 21px; font-weight: 550; letter-spacing: -.035em; }
+.features p, .note p { color: #a8aaac; line-height: 1.65; font-size: 16px; }
+.note { display: grid; grid-template-columns: 1fr 2fr; gap: 7%; padding-block: 48px 60px; }
+.note a { overflow-wrap: anywhere; }
+@media(max-width: 850px) {
+  .hero,.features,.note { grid-template-columns: 1fr; gap: 28px; }
+  .hero { padding-block: 48px 40px; }
+  .stage { max-width: 560px; width: 100%; }
+  .features svg { margin-bottom: 7px; }
+  .note { gap: 8px; }
+  .name { font-size: clamp(52px, 14vw, 82px); }
+  .features p { max-width: 52ch; }
+}
+@media(max-width: 460px) {
+  .action { gap: 16px; }
+  .bar, .wave { padding: 9px 12px; }
+  .wave svg:nth-child(2) { height: 24px; }
+  .lights { gap: 4px; }
+  .lights i { width: 6px; height: 6px; }
+  .brackets::before { border-radius: 7px; }
+}
