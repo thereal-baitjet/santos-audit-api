@@ -27,6 +27,7 @@ const footerGroups = [
       ["OpenAPI specification", "/openapi.json"],
       ["llms.txt", "/llms.txt"],
       ["CI recipe", "/ci"],
+      ["Santos Recorder for Mac", "/santos-recorder"],
       ["GitHub", "https://github.com/thereal-baitjet/santos-audit-api"],
     ],
   },
