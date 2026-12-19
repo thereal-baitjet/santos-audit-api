@@ -30,6 +30,7 @@ export default async function sitemap() {
     "/terms",
     "/santos-recorder",
     "/santos-recorder/privacy",
+    "/take-care",
   ];
   const entries = paths.map((path) => ({
     url: `${SITE_URL}${path}`,

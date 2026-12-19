@@ -28,6 +28,7 @@ const footerGroups = [
       ["llms.txt", "/llms.txt"],
       ["CI recipe", "/ci"],
       ["Santos Recorder for Mac", "/santos-recorder"],
+      ["Take Care virtual pet game", "/take-care"],
       ["GitHub", "https://github.com/thereal-baitjet/santos-audit-api"],
     ],
   },
