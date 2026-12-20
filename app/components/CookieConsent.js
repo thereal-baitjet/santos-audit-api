@@ -63,10 +63,9 @@ export function CookieConsent() {
       aria-label="Cookie consent"
     >
       <p>
-        We use one essential cookie to remember this choice, and privacy-safe,
-        first-party analytics (no third-party trackers, no personal data) only
-        if you accept. Details in our{" "}
-        <a href="/terms#cookies">privacy &amp; cookie notice</a>.
+        We store your cookie choice in your browser. If you accept analytics,
+        we record activity on this site, browser details and a hashed IP address.{" "}
+        <a href="/privacy-policy#cookies">Privacy and cookie details</a>.
       </p>
       <div className="cookie-actions">
         <button
