@@ -28,6 +28,7 @@ export default async function sitemap() {
     "/changelog",
     ...Object.keys(LEARN_ARTICLES).map((slug) => `/learn/${slug}`),
     "/terms",
+    "/privacy-policy",
     "/santos-recorder",
     "/santos-recorder/privacy",
     "/take-care",

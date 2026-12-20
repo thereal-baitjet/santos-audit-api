@@ -35,45 +35,29 @@ export default function TermsPage() {
       </p>
 
       <h2 id="privacy">Privacy and collected data</h2>
-      <ul>
-        <li>Target URLs and operational request metadata may be processed to run and protect the service.</li>
-        <li>Agent Readiness never authenticates to or pays the audited target, creates target accounts, submits forms, or invokes target business tools.</li>
-        <li>Cookie values, API keys, credentials, payment signatures, and target-user personal data are not intentionally collected.</li>
-        <li>Query strings, fragments, credentials, and sensitive headers are redacted from audit evidence where applicable.</li>
-      </ul>
+      <p>
+        Our <a href="/privacy-policy#website">privacy policy</a> explains how we use
+        URLs, website content, contact and payment information, and how to request deletion.
+        For the game, see <a href="/privacy-policy#take-care">Take Care privacy</a>.
+      </p>
+      <p>
+        Agent Readiness does not sign in, make payments, create accounts, submit forms
+        or invoke business tools on the audited site. We redact query strings, fragments,
+        credentials and sensitive headers from audit evidence where applicable.
+      </p>
 
       <h2 id="cookies">Cookies and on-site analytics</h2>
-      <ul>
-        <li>
-          <code>santos_consent</code> — a first-party, strictly necessary cookie that
-          remembers your cookie choice for one year. It stores only the word
-          "all" or "essential"; it is not an identifier and is never sent to third parties.
-        </li>
-        <li>
-          If you accept, we collect privacy-safe, first-party funnel analytics: an event
-          name and a timestamp only — no URLs, query strings, report contents, IP-based
-          fingerprinting, or cross-site tracking. If you decline (or do nothing), no
-          analytics events are sent at all.
-        </li>
-        <li>
-          Admin sign-in (<a href="/admin/login">/admin</a>) sets Supabase session cookies;
-          these are strictly necessary for that authenticated area and are not used on
-          public pages. Stripe may set its own cookies during card checkout, governed by
-          Stripe's privacy policy.
-        </li>
-        <li>
-          You can change or withdraw your choice any time via "Cookie settings" in the
-          footer, or by deleting the cookie in your browser.
-        </li>
-      </ul>
+      <p>
+        Use Cookie settings in the footer to change your choice.
+        See <a href="/privacy-policy#cookies">cookies and analytics</a> for details
+        about optional events, browser information and hashed IP addresses.
+      </p>
 
       <h2>Retention</h2>
       <p>
-        Synchronous audit responses are generated for the requesting client and are not
-        promised as permanent storage. Deep reports and artifacts may be retained for a
-        limited operational period and then expire. Security, rate-limit, payment, and
-        reliability logs may be retained as reasonably necessary to operate, troubleshoot,
-        prevent abuse, and meet applicable obligations.
+        Save any reports you need. Report links and artifacts expire.
+        Our <a href="/privacy-policy#website">privacy policy</a> explains retention
+        for monitoring, support, security and payment records.
       </p>
 
       <h2>Payments and retries</h2>

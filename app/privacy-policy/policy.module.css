@@ -1,0 +1,9 @@
+.policy { margin-inline: auto; overflow-wrap: anywhere; }
+.policy nav { display: flex; flex-wrap: wrap; gap: .75rem 1.4rem; margin-block: 1.5rem; }
+.policy a { text-decoration: underline; text-underline-offset: .2em; }
+.policy h2, .policy h3 { scroll-margin-top: 7rem; line-height: 1.25; }
+.policy h3 { margin-top: 1.8rem; font-size: 1.2rem; }
+.policy p, .policy ul, .policy li { margin-block: .9rem; }
+.policy strong { color: inherit; }
+.policy .summary { padding: 1.1rem 1.25rem; background: #e8f6ee; color: #163d30; border-radius: 12px; }
+.policy .summary strong { color: inherit; }

@@ -91,7 +91,8 @@ export function SiteFooter() {
           Independently built in Charlotte, NC.
         </span>
         <div>
-          <a href="/terms">Terms &amp; privacy</a>
+          <a href="/terms">Terms</a>
+          <a href="/privacy-policy">Privacy policy</a>
           <button type="button" data-cookie-settings>
             Cookie settings
           </button>
